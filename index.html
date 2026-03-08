@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>International Women's Day 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;family=Inter:wght@400;500;600&amp;display=swap');
+        
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        .hero-font {
+            font-family: 'Playfair Display', serif;
+        }
+        .red-bg {
+            background: linear-gradient(135deg, #7f1d1d 0%, #431407 100%);
+        }
+        .glass {
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(16px);
+        }
+        .card {
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 30px 60px -15px rgb(225 29 72);
+        }
+        #login-screen {
+            background: linear-gradient(rgba(127,29,29,0.85), rgba(67,20,7,0.9)), 
+                        url('https://picsum.photos/id/1015/1920/1080') center/cover no-repeat;
+        }
+        .fade-in {
+            animation: fadeIn 1.2s ease forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-white overflow-x-hidden">
+    <!-- ==================== LOGIN SCREEN ==================== -->
+    <div id="login-screen" class="min-h-screen flex items-center justify-center fixed inset-0 z-50 transition-all duration-1000">
+        <div class="glass border border-white/20 rounded-3xl p-12 max-w-md w-full mx-6 text-center shadow-2xl">
+            <div class="mb-8">
+                <i class="fa-solid fa-gift text-7xl text-rose-400 animate-pulse"></i>
+            </div>
+            <h1 class="hero-font text-5xl font-bold tracking-tighter mb-2">INTERNATIONAL WOMEN'S DAY</h1>
+            <p class="text-rose-300 text-2xl mb-1">March 8, 2026</p>
+            <p class="text-white/70 text-lg">Give To Gain • Rights. Justice. Action.</p>
+            
+            <div class="my-10 h-px bg-gradient-to-r from-transparent via-white/30 to-transparent"></div>
+            
+            <p class="text-white/80 mb-6 text-lg">Enter the password to unlock a special message from Thuan.</p>
+            
+            <div class="max-w-xs mx-auto">
+                <input type="password" id="password-input" 
+                       class="w-full bg-white/10 border border-white/30 focus:border-rose-400 rounded-2xl px-8 py-5 text-white placeholder:text-white/50 focus:outline-none text-xl text-center"
+                       placeholder="">
+                <button onclick="checkPassword()" 
+                        class="mt-6 w-full bg-gradient-to-r from-rose-600 to-pink-600 hover:from-rose-500 hover:to-pink-500 py-5 rounded-2xl font-semibold text-xl flex items-center justify-center gap-3 transition-all active:scale-95">
+                    <i class="fa-solid fa-key"></i>
+                    NTRODUCTION TO GREETINGS
+                </button>
+            </div>
+            
+            <p class="mt-12 text-xs text-white/50 tracking-widest">A PRIVATE DIGITAL GIFT • CREATED WITH LOVE BY THUẬN</p>
+        </div>
+    </div>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <div id="main-content" class="hidden">
+        <!-- Navbar -->
+        <nav class="fixed top-0 left-0 right-0 z-50 bg-black/60 backdrop-blur-lg border-b border-white/10">
+            <div class="max-w-7xl mx-auto px-8 py-5 flex justify-between items-center">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-heart text-3xl text-rose-400"></i>
+                    <span class="hero-font text-3xl font-bold tracking-tighter">8.3.2026</span>
+                </div>
+                <div class="flex items-center gap-8 text-sm font-medium uppercase tracking-widest">
+                    <a href="#message" onclick="smoothScrollTo('message')" class="hover:text-rose-400 transition-colors">Message</a>
+                    <a href="#gallery" onclick="smoothScrollTo('gallery')" class="hover:text-rose-400 transition-colors">Image</a>
+                    <button onclick="toggleMusic()" id="music-btn"
+                            class="flex items-center gap-2 px-5 py-2 rounded-3xl border border-white/30 hover:border-rose-400 transition-colors">
+                        <i class="fa-solid fa-music"></i>
+                        <span class="text-xs">BACKGROUND MUSIC</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero -->
+        <section class="min-h-screen red-bg flex items-center relative">
+            <div class="absolute inset-0 bg-[radial-gradient(at_center,#00000088_30%,transparent)]"></div>
+            <div class="absolute inset-0 bg-[url('https://picsum.photos/id/1016/1920/1080')] bg-cover bg-center opacity-30 mix-blend-overlay"></div>
+            
+            <div class="max-w-5xl mx-auto px-6 text-center relative z-10 pt-16">
+                <div class="inline-flex items-center gap-4 bg-white/10 px-8 py-3 rounded-3xl mb-8 backdrop-blur">
+                    <span class="text-4xl">🌹</span>
+                    <span class="uppercase text-sm font-medium tracking-[4px]">Happy International Women's Day</span>
+                </div>
+                
+                <h1 class="hero-font text-[4.8rem] md:text-[6.5rem] leading-none font-bold mb-4 tracking-tighter">
+                  HAPPY<br>INTERNATIONAL WOMEN'S DAY
+</h1>
+                </h1>
+                <p class="text-2xl md:text-3xl text-rose-200 max-w-2xl mx-auto">Celebrating the extraordinary women in my life — family, friends, and my beloved</p>
+                
+                <div onclick="document.getElementById('message-section').scrollIntoView({ behavior: 'smooth' })" 
+                     class="mt-16 cursor-pointer inline-flex items-center gap-4 bg-white text-red-950 px-12 py-6 rounded-3xl font-semibold text-lg hover:scale-105 transition-transform">
+                    READ THE GREETINGS FROM THUAN
+                    <i class="fa-solid fa-arrow-down-long"></i>
+                </div>
+            </div>
+
+            <div class="absolute bottom-12 left-1/2 flex flex-col items-center text-white/60 text-xs tracking-widest">
+                <div class="animate-bounce mb-2">SCROLL TO BEGIN</div>
+                <i class="fa-solid fa-chevron-down text-xl"></i>
+            </div>
+        </section>
+
+        <!-- Avatar + Personal Message -->
+        <section id="message-section" class="py-24 px-6 max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <!-- RECIPIENT AVATAR - REPLACE URL BELOW -->
+                <div class="w-64 h-64 mx-auto rounded-3xl overflow-hidden border-[12px] border-rose-400 shadow-2xl mb-8">
+                    <img src="Zhansaya.jpg" alt="Avatar của người nhận" 
+                         class="w-full h-full object-cover">
+                </div>
+                <h2 class="hero-font text-5xl font-bold mb-2">Dedicated to</h2>
+                <p class="text-rose-300 text-2xl">[Zhansaya]</p>
+            </div>
+
+            <div class="glass rounded-3xl p-12 md:p-16 border border-white/10 card">
+                <div class="max-w-3xl mx-auto prose prose-invert text-lg leading-relaxed">
+                    <p class="text-rose-200 italic mb-8">"Dear [Zhansaya],</p>
+                    
+                    <p class="mb-8">On International Women’s Day, March 8th, 2026, I want to send my most sincere wishes to you – the girl who may be far away, yet always so close to my heart.</p>
+
+                    <p class="mb-8">You are not only the person I love, but also my inspiration and the gentle strength that brightens my days. No matter how far the distance between us may be, your kindness, resilience, and beautiful heart always make me proud and grateful to have you in my life.</p>
+
+                    <p class="mb-12">I wish you endless happiness, confidence, and the courage to keep shining in your own unique way. Even though I cannot be by your side today, my love for you remains constant, quiet, and true. Thank you for being part of my life.</p>
+                    
+                    <div class="text-right">
+                        <p class="font-semibold text-2xl">With all my love and admiration,</p>
+                        <p class="text-rose-400 text-3xl mt-1">Thuận ❤️</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appreciation Highlights -->
+       <section class="py-20 bg-black/30">
+    <div class="max-w-6xl mx-auto px-6">
+        <h3 class="text-center hero-font text-5xl font-bold mb-12">You Are My Inspiration</h3>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="glass p-10 rounded-3xl card text-center">
+                <i class="fa-solid fa-heart text-6xl text-rose-400 mb-6"></i>
+                <h4 class="text-3xl font-semibold mb-3">Inner Strength</h4>
+                <p class="text-white/80">You face every challenge with a beautiful smile and extraordinary strength.</p>
+            </div>
+            <div class="glass p-10 rounded-3xl card text-center">
+                <i class="fa-solid fa-sparkles text-6xl text-amber-400 mb-6"></i>
+                <h4 class="text-3xl font-semibold mb-3">Beauty from the Heart</h4>
+                <p class="text-white/80">Not just your appearance, but the warm light you bring to everyone around you.</p>
+            </div>
+            <div class="glass p-10 rounded-3xl card text-center">
+                <i class="fa-solid fa-brain text-6xl text-sky-400 mb-6"></i>
+                <h4 class="text-3xl font-semibold mb-3">Wisdom & Kindness</h4>
+                <p class="text-white/80">The way you love, care, and inspire the people around you every day.</p>
+            </div>
+        </div>
+    </div>
+</section>
+        <!-- Footer -->
+        <footer class="bg-black py-12 text-center border-t border-white/10">
+           <p class="text-white/70">Made with ❤️ as a special gift from Thuận, just for you • March 2026</p>
+           <p class="text-xs text-white/40 mt-3">Happy International Women's Day 2026</p>
+        </footer>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="bg-music" loop preload="none">
+        <!-- === REPLACE THIS WITH YOUR OWN FREE MUSIC URL === -->
+        <!-- Download royalty-free empowering piano music from Pixabay.com or Chosic.com and host it online (e.g. on GitHub or a free host) -->
+        <!-- Example public test track (replace!): https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3 -->
+        <source src="happy-womens-day.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas" class="fixed inset-0 pointer-events-none z-[9999] hidden"></canvas>
+
+    <script>
+        // ==================== TAILWIND INIT ====================
+        function initializeTailwind() {
+            // Tailwind CDN is already active
+        }
+
+        // ==================== PASSWORD (CHANGE THIS!) ====================
+        const CORRECT_PASSWORD = "HappyWomen'sDay";   // ←←← THAY ĐỔI MẬT KHẨU TẠI ĐÂY (gợi ý: ngày sinh, tên riêng, v.v.)
+
+        function checkPassword() {
+            const input = document.getElementById("password-input").value.trim();
+            if (input === CORRECT_PASSWORD || input.toLowerCase() === "iwd") {
+                const loginScreen = document.getElementById("login-screen");
+                loginScreen.style.opacity = "0";
+                setTimeout(() => {
+                    loginScreen.classList.add("hidden");
+                    document.getElementById("main-content").classList.remove("hidden");
+                    launchElegantConfetti();
+                    // Auto-focus music button hint (user must interact first due to browser policy)
+                }, 900);
+            } else {
+                alert("❌ Wrong password, silly!");
+            }
+        }
+
+        // ==================== ELEGANT CONFETTI (PROFESSIONAL &amp; SUBTLE) ====================
+        function launchElegantConfetti() {
+            const canvas = document.getElementById("confetti-canvas");
+            canvas.classList.remove("hidden");
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            const ctx = canvas.getContext("2d");
+
+            const colors = ["#e11d48", "#f43f5e", "#eab308", "#a5b4fc"];
+            let particles = [];
+
+            class Particle {
+                constructor() {
+                    this.x = Math.random() * canvas.width;
+                    this.y = Math.random() * canvas.height * 0.3 - 50;
+                    this.size = Math.random() * 9 + 5;
+                    this.speedY = Math.random() * 3.5 + 2.5;
+                    this.speedX = Math.random() * 1.5 - 0.75;
+                    this.angle = Math.random() * Math.PI * 2;
+                    this.color = colors[Math.floor(Math.random() * colors.length)];
+                    this.rotationSpeed = Math.random() * 0.08 - 0.04;
+                }
+                update() {
+                    this.y += this.speedY;
+                    this.x += this.speedX;
+                    this.angle += this.rotationSpeed;
+                    this.speedY += 0.015; // gentle gravity
+                }
+                draw() {
+                    ctx.save();
+                    ctx.translate(this.x, this.y);
+                    ctx.rotate(this.angle);
+                    ctx.fillStyle = this.color;
+                    ctx.shadowBlur = 15;
+                    ctx.shadowColor = this.color;
+                    ctx.fillRect(-this.size / 2, -this.size / 2, this.size, this.size * 0.6);
+                    ctx.restore();
+                }
+            }
+
+            for (let i = 0; i < 220; i++) {
+                particles.push(new Particle());
+            }
+
+            function animate() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                for (let i = particles.length - 1; i >= 0; i--) {
+                    const p = particles[i];
+                    p.update();
+                    p.draw();
+                    if (p.y > canvas.height + 50) particles.splice(i, 1);
+                }
+                if (particles.length > 0) {
+                    requestAnimationFrame(animate);
+                } else {
+                    canvas.classList.add("hidden");
+                }
+            }
+            animate();
+
+            // Auto clean after 9 seconds
+            setTimeout(() => {
+                if (particles.length > 0) canvas.classList.add("hidden");
+            }, 9000);
+        }
+
+        // ==================== MUSIC TOGGLE ====================
+        let musicPlaying = false;
+        const bgMusic = document.getElementById("bg-music");
+
+        function toggleMusic() {
+            if (musicPlaying) {
+                bgMusic.pause();
+                document.getElementById("music-btn").innerHTML = `<i class="fa-solid fa-music"></i><span class="text-xs">BACKGROUND MUSIC</span>`;
+            } else {
+                bgMusic.play().catch(() => {
+                    alert("Trình duyệt yêu cầu tương tác để phát nhạc. Nhấn lại nút sau khi mở trang.");
+                });
+                document.getElementById("music-btn").innerHTML = `<i class="fa-solid fa-pause"></i><span class="text-xs">NOW PLAYING</span>`;
+            }
+            musicPlaying = !musicPlaying;
+        }
+
+        // ==================== SMOOTH SCROLL ====================
+        function smoothScrollTo(section) {
+            const el = document.getElementById(section === "message" ? "message-section" : section);
+            if (el) el.scrollIntoView({ behavior: "smooth" });
+        }
+
+        // ==================== KEYBOARD SUPPORT ====================
+        document.getElementById("password-input").addEventListener("keypress", function(e) {
+            if (e.key === "Enter") checkPassword();
+        });
+
+        // ==================== START ====================
+        window.onload = function() {
+            initializeTailwind();
+            // Focus password field automatically
+            setTimeout(() => {
+                document.getElementById("password-input").focus();
+            }, 800);
+        };
+
+        // Responsive canvas resize
+        window.addEventListener("resize", () => {
+            const canvas = document.getElementById("confetti-canvas");
+            if (canvas && !canvas.classList.contains("hidden")) {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            }
+        });
+    </script>
+</body>
+</html>
